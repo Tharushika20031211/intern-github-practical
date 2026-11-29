@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intern Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Intern Task Manager</h1>
+            <p>Manage Your Daily Internship Tasks</p>
+        </header>
+
+        <section class="intern-info">
+            <h2>Intern Information</h2>
+            <p>Welcome to your task management system!</p>
+            <p><strong>Intern Name:</strong> Dilmi</p>
+        </section>
+
+        <section class="task-section">
+            <h2>My Tasks</h2>
+
+            <div class="input-area">
+                <input type="text" id="taskInput"
+                       placeholder="Enter your task">
+
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <section class="completed-section">
+            <h2>Completed Tasks</h2>
+            <ul id="completedList"></ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
