@@ -100,3 +100,26 @@ li {
         flex-direction: column;
     }
 }
+header {
+    background: linear-gradient(135deg, #243b55, #141e30);
+}
+
+.intern-info {
+    border-left: 5px solid #198754;
+}
+
+.task-section {
+    border-left: 5px solid #0d6efd;
+}
+
+.completed-section {
+    border-left: 5px solid #198754;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
