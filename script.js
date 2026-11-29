@@ -25,6 +25,7 @@ function addTask() {
         button.remove();
 
         completedList.appendChild(li);
+        updateDashboard();
 
     };
 
@@ -34,4 +35,20 @@ function addTask() {
     document.getElementById("taskList").appendChild(li);
 
     input.value = "";
+    updateDashboard();
+}
+function updateDashboard() {
+
+    let total = document.querySelectorAll("#taskList li").length +
+                document.querySelectorAll("#completedList li").length;
+
+    let completed = document.querySelectorAll("#completedList li").length;
+
+    let pending = total - completed;
+
+    document.getElementById("totalTasks").textContent = total;
+
+    document.getElementById("completedTasks").textContent = completed;
+
+    document.getElementById("pendingTasks").textContent = pending;
 }

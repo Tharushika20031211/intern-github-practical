@@ -123,3 +123,31 @@ button {
 button:hover {
     transform: scale(1.03);
 }
+.dashboard {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+.dashboard-cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 150px;
+    background: #f0f4f8;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #198754;
+}
